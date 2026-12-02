@@ -1,0 +1,7 @@
+.git
+target
+**/target
+.env
+.env.*
+Dockerfile
+docker-compose*.yml

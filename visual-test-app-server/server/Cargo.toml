@@ -1,0 +1,29 @@
+[package]
+name = "visual-test-app-server"
+version = "0.1.0"
+edition.workspace = true
+default-run = "visual-test-app-server"
+
+[dependencies]
+visual-test-app-api = { path = "../api" }
+visual-test-app-engine = { path = "../engine" }
+aws-sdk-s3.workspace = true
+axum.workspace = true
+bytes.workspace = true
+chrono.workspace = true
+dotenvy.workspace = true
+futures.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sqlx.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tower.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+uuid.workspace = true
+zip = { version = "=2.6.1", default-features = false, features = ["deflate"] }
+
+[dev-dependencies]
+image.workspace = true
+tower = { workspace = true, features = ["util"] }

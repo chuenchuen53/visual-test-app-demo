@@ -1,0 +1,11 @@
+[package]
+name = "visual-test-app-engine"
+version = "0.1.0"
+edition.workspace = true
+
+[dependencies]
+blazediff.workspace = true
+image.workspace = true
+
+[dev-dependencies]
+image = { workspace = true, features = ["png"] }
